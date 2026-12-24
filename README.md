@@ -1,1 +1,2 @@
- # My AI Project ##Summary   This project explores practical applications of artificial intelligence. It is developed as part of the Building AI course   
+ # My AI Project  
+## Summary Building AI course project. This project explores practical applications of artificial intelligence.
